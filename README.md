@@ -29,3 +29,4 @@ pip install requests
 # ติดตั้งสำหรับการทดสอบ Asynchronous
 pip install aiohttp
 <img width="930" height="355" alt="mul" src="https://github.com/user-attachments/assets/6baf8594-3d89-4090-821e-32eea919edd1" />
+<img width="1427" height="927" alt="3" src="https://github.com/user-attachments/assets/9f729329-6831-41eb-9f11-60c104f9b109" />
